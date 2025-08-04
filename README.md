@@ -1,50 +1,12 @@
-# Welcome to your Expo app 👋
+# Calculadora de Bitola de Fios
+### - Descrição: Este projeto é uma calculadora para determinar a bitola (seção transversal em mm²) de cabos elétricos necessária para uma determinada distância e corrente, considerando tensões de 127V e 220V. As constantes nas fórmulas são específicas para cálculos de queda de tensão em circuitos elétricos, baseadas em parâmetros como condutividade e limite de queda.
+### - Para que serve: É uma ferramenta útil para eletricistas, engenheiros ou estudantes que precisam dimensionar corretamente a fiação em instalações elétricas, garantindo segurança e evitando perdas de energia devido a cabos finos demais para a corrente e distância.
+# Como funciona (Uso):
+- Distância em metros: Digite o comprimento total do circuito em metros (ex: 30 para 30 metros).
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+- Corrente: Digite a corrente elétrica esperada no circuito em Ampères (ex: 10 para 10 Amperes).
 
-## Get started
+#### - Clique em "Calcular Bitola".
+- O aplicativo mostrará a bitola recomendada para Tensão 127V e para Tensão 220V (ex: "A bitola recomendada para Tensão 127V é: 2.03mm²").
 
-1. Install dependencies
-
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+![print](./assets/images/print.png)
